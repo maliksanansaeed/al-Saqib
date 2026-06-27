@@ -1,0 +1,6 @@
+{
+  "name": "Al-Saqib Travels Admin Console",
+  "description": "Interactive Canva and Figma-style real-time Homepage Builder and administrative panels for Al-Saqib Travels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
